@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "roboto",sans-serif;
+}
+#header{
+    background: radial-gradient(circle,rgb(226,0,14)0%,rgb(197,4,9)76%,rgb(160,6,8)100%);
+    color: #fff;
+}
+.container{
+    margin: 0 7rem;
+    height: 100%;
+}
+a{
+    text-decoration: none;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 0;
+}
+nav.logo{
+    width: 80px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+nav ul a{
+    color: #fff;
+    text-decoration: none;
+    padding: 20px;
+}
+#header{
+    display: flex;
+    justify-content: space-between;
+    align-items: 65%;
+}
+#header .content .content-text h1{
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 10px;
+    text-shadow: 4px 4px o #25252d,1px 1px 0 #25252d;
+}
+#header.content.content-text h1 span{
+font-size: 70px;
+}
+#header.content.content-text h1 p{
+    width: 60%;
+    line-height:1.4 ;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+.btn{
+    display: inline;
+    font-size: 14px;
+    padding: 10px 15px;
+    background-color: plum;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.btn :hover{
+    color: #f4e412;
+    background-color: transparent;
+    border: 1px solid #f4e412;
+}
